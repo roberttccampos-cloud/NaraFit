@@ -96,40 +96,6 @@ O projeto possui tratamento de exceções para impedir:
 
 ---
 
-## 📂 Estrutura do Projeto
-
-```text
-Nara-Fit/
-│
-├── main.py
-├── README.md
-└── assets/
-```
-
----
-
-## ▶️ Como executar
-
-1. Clone o repositório
-
-```bash
-git clone https://github.com/seuusuario/nara-fit.git
-```
-
-2. Acesse a pasta
-
-```bash
-cd nara-fit
-```
-
-3. Execute o programa
-
-```bash
-python main.py
-```
-
----
-
 ## 🎯 Objetivo Acadêmico
 
 Este projeto foi desenvolvido como atividade prática para consolidar os conhecimentos iniciais de programação em Python, utilizando um cenário real de cadastro e gerenciamento de alunos de academia.
